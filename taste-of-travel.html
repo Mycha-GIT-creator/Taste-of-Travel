@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Taste of Travel — Global Cuisine & Culinary Adventures</title>
+  <meta name="description" content="Embark on a culinary journey across continents. Discover authentic recipes, immersive food stories, and the rich cultures behind every unforgettable meal."/>
+  <link rel="stylesheet" href="taste-of-travel.css" />
+</head>
+<body>
+
+
+  <nav class="nav" id="nav">
+    <a class="nav__logo" href="#">Taste <span>of</span> Travel</a>
+    <ul class="nav__links">
+      <li><a href="#recipes">Recipes</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#">Regions</a></li>
+      <li><a href="#">Chefs</a></li>
+      <li><a href="#newsletter">Magazine</a></li>
+    </ul>
+    <button class="nav__cta">Subscribe</button>
+  </nav>
+
+
+  <section class="masthead">
+
+    
+
+    <div class="masthead__left">
+      <div class="masthead__kicker">Volume XII · Global Cuisine · 2026</div>
+      <h1 class="masthead__title">
+        Where Every<br>Dish Tells<br>a <em>Story</em>
+      </h1>
+      <p class="masthead__sub">
+        Embark on a culinary journey across continents. Discover authentic recipes,
+        immersive food stories, and the rich cultures behind every unforgettable meal.
+      </p>
+      <a class="btn btn--primary masthead__cta" href="#recipes">
+        Explore Recipes
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <div class="masthead__stats">
+        <div>
+          <div class="stat__num">120+</div>
+          <div class="stat__label">Recipes</div>
+        </div>
+        <div>
+          <div class="stat__num">48</div>
+          <div class="stat__label">Countries</div>
+        </div>
+        <div>
+          <div class="stat__num">32</div>
+          <div class="stat__label">Guest Chefs</div>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="masthead__right">
+      <img
+        class="masthead__img"
+        src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&q=85"
+        alt="A vibrant overhead spread of global dishes and ingredients"
+        loading="eager"
+      />
+      <div class="masthead__overlay"></div>
+      <div class="masthead__accent"></div>
+
+      
+      <div class="float-tag float-tag--1">
+        <span class="dot"></span>Fresh Herbs &amp; Spices
+      </div>
+      <div class="float-tag float-tag--2">
+        <span class="dot"></span>48 Countries Covered
+      </div>
+      <div class="float-tag float-tag--3">
+        <span class="dot"></span>Authentic Recipes
+      </div>
+    </div>
+
+  </section>
+
+
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-inner">
+      <span class="marquee-item">Vietnamese Phở</span>
+      <span class="marquee-item">Moroccan Tagine</span>
+      <span class="marquee-item">Greek Mezze</span>
+      <span class="marquee-item">Japanese Omakase</span>
+      <span class="marquee-item">Peruvian Ceviche</span>
+      <span class="marquee-item">Indian Biryani</span>
+      <span class="marquee-item">French Tarte Tatin</span>
+      <span class="marquee-item">Mexican Mole</span>
+      <span class="marquee-item">Ethiopian Injera</span>
+      <span class="marquee-item">Lebanese Kibbeh</span>
+      <span class="marquee-item">Vietnamese Phở</span>
+      <span class="marquee-item">Moroccan Tagine</span>
+      <span class="marquee-item">Greek Mezze</span>
+      <span class="marquee-item">Japanese Omakase</span>
+      <span class="marquee-item">Peruvian Ceviche</span>
+      <span class="marquee-item">Indian Biryani</span>
+      <span class="marquee-item">French Tarte Tatin</span>
+      <span class="marquee-item">Mexican Mole</span>
+      <span class="marquee-item">Ethiopian Injera</span>
+      <span class="marquee-item">Lebanese Kibbeh</span>
+    </div>
+  </div>
+
+
+  <section class="section" id="recipes">
+
+    <div class="section__header reveal">
+      <div>
+        <div class="section__label">Culinary Atlas</div>
+        <h2 class="section__title">Featured <em>Recipes</em><br>by Region</h2>
+      </div>
+      <a class="section__link" href="#">
+        View all recipes
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="region-tabs reveal" role="tablist">
+      <button class="region-tab active" role="tab" onclick="setTab(this)">All Regions</button>
+      <button class="region-tab" role="tab" onclick="setTab(this)">Asia</button>
+      <button class="region-tab" role="tab" onclick="setTab(this)">Europe</button>
+      <button class="region-tab" role="tab" onclick="setTab(this)">Middle East</button>
+      <button class="region-tab" role="tab" onclick="setTab(this)">Americas</button>
+      <button class="region-tab" role="tab" onclick="setTab(this)">Africa</button>
+    </div>
+
+    <div class="recipe-grid reveal">
+
+     
+      <article class="recipe-card recipe-card--featured">
+        <div class="recipe-card__img">
+          <img
+            src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=900&q=80"
+            alt="A steaming bowl of Hanoi Pho Bo"
+            loading="lazy"
+          />
+          <div class="recipe-card__img-overlay"></div>
+          <div class="recipe-card__badge">
+            <span class="u-lemon-badge">Editor's Pick</span>
+          </div>
+        </div>
+        <div class="recipe-card__body">
+          <div class="recipe-card__region">Southeast Asia · Vietnam</div>
+          <h3 class="recipe-card__name">Hà Nội Phở Bò</h3>
+          <p class="recipe-card__desc">
+            A soul-warming bowl of silky rice noodles in a deeply aromatic broth — charred ginger,
+            star anise, cinnamon — crowned with tender slices of beef and a tangle of fresh herbs.
+            This is the dish that started it all.
+          </p>
+          <div class="recipe-card__meta">
+            <span class="recipe-card__meta-item">⏱ 4 hrs</span>
+            <span class="recipe-card__meta-item">👤 Serves 6</span>
+            <span class="recipe-card__meta-item">🌿 Intermediate</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="recipe-card">
+        <div class="recipe-card__img">
+          <img
+            src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=700&q=80"
+            alt="Moroccan Lamb Tagine with preserved lemon"
+            loading="lazy"
+          />
+          <div class="recipe-card__img-overlay"></div>
+          <div class="recipe-card__badge">
+            <span class="u-lemon-badge">New</span>
+          </div>
+        </div>
+        <div class="recipe-card__body">
+          <div class="recipe-card__region">North Africa · Morocco</div>
+          <h3 class="recipe-card__name">Lamb Tagine &amp; Preserved Lemon</h3>
+          <div class="recipe-card__meta">
+            <span class="recipe-card__meta-item">⏱ 2.5 hrs</span>
+            <span class="recipe-card__meta-item">👤 Serves 4</span>
+          </div>
+        </div>
+      </article>
+
+    
+      <article class="recipe-card">
+        <div class="recipe-card__img">
+          <img
+            src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=700&q=80"
+            alt="Greek lemon orzo with fresh herbs and feta cheese"
+            loading="lazy"
+          />
+          <div class="recipe-card__img-overlay"></div>
+        </div>
+        <div class="recipe-card__body">
+          <div class="recipe-card__region">Southern Europe · Greece</div>
+          <h3 class="recipe-card__name">Lemon Orzo with Feta &amp; Herbs</h3>
+          <div class="recipe-card__meta">
+            <span class="recipe-card__meta-item">⏱ 30 min</span>
+            <span class="recipe-card__meta-item">👤 Serves 4</span>
+          </div>
+        </div>
+      </article>
+
+   
+      <article class="recipe-card">
+        <div class="recipe-card__img">
+          <img
+            src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=700&q=80"
+            alt="Kerala coconut dhal with spiced temper"
+            loading="lazy"
+          />
+          <div class="recipe-card__img-overlay"></div>
+          <div class="recipe-card__badge">
+            <span class="u-lemon-badge">Vegan</span>
+          </div>
+        </div>
+        <div class="recipe-card__body">
+          <div class="recipe-card__region">South Asia · India</div>
+          <h3 class="recipe-card__name">Kerala Coconut Dhal</h3>
+          <div class="recipe-card__meta">
+            <span class="recipe-card__meta-item">⏱ 45 min</span>
+            <span class="recipe-card__meta-item">👤 Serves 4</span>
+          </div>
+        </div>
+      </article>
+
+     
+      <article class="recipe-card">
+        <div class="recipe-card__img">
+          <img
+            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=700&q=80"
+            alt="Oaxacan black mole on a rustic plate"
+            loading="lazy"
+          />
+          <div class="recipe-card__img-overlay"></div>
+        </div>
+        <div class="recipe-card__body">
+          <div class="recipe-card__region">Latin America · Mexico</div>
+          <h3 class="recipe-card__name">Oaxacan Black Mole</h3>
+          <div class="recipe-card__meta">
+            <span class="recipe-card__meta-item">⏱ 3 hrs</span>
+            <span class="recipe-card__meta-item">👤 Serves 6</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <section class="section section--off" id="stories">
+
+    <div class="section__header reveal">
+      <div>
+        <div class="section__label">From Our Editors</div>
+        <h2 class="section__title">Chef &amp; <em>Travel</em><br>Stories</h2>
+      </div>
+      <a class="section__link" href="#">
+        All stories
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="stories-grid">
+
+    
+      <article class="story-card story-card--wide reveal">
+        <div class="story-card__img">
+          <img
+            src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80"
+            alt="A Japanese chef carefully preparing ramen broth"
+            loading="lazy"
+          />
+          <div class="story-card__img-overlay"></div>
+        </div>
+        <div class="story-card__content">
+          <div class="story-card__category">Chef Profile · Tokyo, Japan</div>
+          <h3 class="story-card__title">The Last Ramen Master of Shinjuku</h3>
+          <p class="story-card__excerpt">
+            At 73, Chef Hiroshi Tanaka still arrives before dawn to tend his broth — a ritual unchanged
+            in fifty years. We spent three days in his tiny twelve-seat shop learning what it truly means
+            to dedicate an entire life to a single, perfect bowl.
+          </p>
+          <div class="story-card__author">
+            <div class="story-card__avatar">
+              <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&q=80" alt="Mei Yoshida"/>
+            </div>
+            <div>
+              <div class="author__name">Mei Yoshida</div>
+              <div class="author__role">Senior Food Editor</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Provence -->
+      <article class="story-card reveal reveal-delay-1">
+        <div class="story-card__img">
+          <img
+            src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=700&q=80"
+            alt="Rolling lavender fields and olive trees in Provence"
+            loading="lazy"
+          />
+          <div class="story-card__img-overlay"></div>
+        </div>
+        <div class="story-card__content">
+          <div class="story-card__category">Travel · Provence, France</div>
+          <h3 class="story-card__title">Chasing Lavender &amp; Olive Oil Through Southern France</h3>
+          <p class="story-card__excerpt">
+            From the Saturday markets of Apt to hidden olive groves, our correspondent traces the
+            ingredients that make Provençal cooking feel like sunlight in a bowl.
+          </p>
+          <div class="story-card__author">
+            <div class="story-card__avatar">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Isabelle Moreau"/>
+            </div>
+            <div>
+              <div class="author__name">Isabelle Moreau</div>
+              <div class="author__role">Travel Correspondent</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Peru -->
+      <article class="story-card reveal reveal-delay-2">
+        <div class="story-card__img">
+          <img
+            src="https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=700&q=80"
+            alt="Fresh ceviche plated in Lima, Peru"
+            loading="lazy"
+          />
+          <div class="story-card__img-overlay"></div>
+        </div>
+        <div class="story-card__content">
+          <div class="story-card__category">Culture · Lima, Peru</div>
+          <h3 class="story-card__title">Ceviche, Coast &amp; the Soul of Lima's Market</h3>
+          <p class="story-card__excerpt">
+            Inside the sprawling Surquillo market, fishmongers and chilli vendors reveal the
+            centuries-old culture behind Peru's most iconic dish — and why it's far more than
+            just raw fish.
+          </p>
+          <div class="story-card__author">
+            <div class="story-card__avatar">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Carlos Vega"/>
+            </div>
+            <div>
+              <div class="author__name">Carlos Vega</div>
+              <div class="author__role">Culinary Anthropologist</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+ 
+  <section class="section section--dark" id="newsletter">
+    <div class="newsletter__inner">
+
+      <div class="reveal">
+        <div class="section__label">Join the Community</div>
+        <h2 class="section__title">
+          Never Miss a<br><em>Culinary Journey</em>
+        </h2>
+        <p style="color:rgba(255,255,255,0.5); font-size:0.9rem; line-height:1.85; margin-top:1.2rem;">
+          Receive hand-selected recipes, exclusive chef interviews, and behind-the-scenes
+          travel stories — curated fortnightly by our editors from around the world.
+        </p>
+        <div class="newsletter__perks">
+          <div class="perk"><span class="perk__dot"></span>Two curated newsletters per month</div>
+          <div class="perk"><span class="perk__dot"></span>Early access to seasonal recipe drops</div>
+          <div class="perk"><span class="perk__dot"></span>Exclusive chef Q&amp;As and travel guides</div>
+          <div class="perk"><span class="perk__dot"></span>Free digital recipe booklet on signup</div>
+        </div>
+      </div>
+
+      <div class="newsletter__form reveal reveal-delay-1">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="fname">First Name</label>
+            <input class="form-input" id="fname" type="text" placeholder="Sofia" autocomplete="given-name"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="lname">Last Name</label>
+            <input class="form-input" id="lname" type="text" placeholder="Lawson" autocomplete="family-name"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email Address</label>
+          <input class="form-input" id="email" type="email" placeholder="sofia@example.com" autocomplete="email"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="region">Favourite Cuisine Region</label>
+          <select class="form-select" id="region">
+            <option value="">Select a region…</option>
+            <option>Asia &amp; Southeast Asia</option>
+            <option>Middle East &amp; North Africa</option>
+            <option>Europe &amp; Mediterranean</option>
+            <option>The Americas</option>
+            <option>Sub-Saharan Africa</option>
+          </select>
+        </div>
+        <button class="btn--newsletter" type="button" onclick="handleSubscribe(this)">
+          Subscribe to the Newsletter
+        </button>
+        <p class="form-note">
+          By subscribing you agree to our Privacy Policy. Unsubscribe at any time —
+          no hard feelings, we promise.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="footer__logo">Taste <span>of</span> Travel</div>
+    <div class="footer__copy">© 2026 Taste of Travel. All rights reserved.</div>
+    <nav class="footer__links" aria-label="Footer links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Contact</a>
+      <a href="#">Instagram</a>
+    </nav>
+  </footer>
+
+
+  <script>
+    /* Nav shrink on scroll */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    /* Region tab switcher */
+    function setTab(el) {
+      document.querySelectorAll('.region-tab').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+    }
+
+    /* Scroll reveal */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    /* Newsletter subscribe */
+    function handleSubscribe(btn) {
+      const email = document.getElementById('email').value.trim();
+      if (!email || !email.includes('@')) {
+        const inp = document.getElementById('email');
+        inp.focus();
+        inp.style.borderColor = '#E25050';
+        setTimeout(() => inp.style.borderColor = '', 1800);
+        return;
+      }
+      btn.textContent = '✓ You\'re on the list!';
+      btn.style.background = 'var(--sage)';
+      btn.style.color = '#fff';
+      btn.disabled = true;
+    }
+  </script>
+
+</body>
+</html>
